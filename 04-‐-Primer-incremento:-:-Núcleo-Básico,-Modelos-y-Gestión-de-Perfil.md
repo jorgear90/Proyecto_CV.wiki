@@ -22,9 +22,9 @@
   - Descripcion
 
  • ExperienciaLaboral: EntidadBase
-  - AñoInicio
-  - AñoTermino?
-  - Vigente?
+  - FechaInicio
+  - FechaTermino?
+  - Vigente
   - Empresa
   - Descripcion
 
