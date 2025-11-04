@@ -9,31 +9,35 @@
 
 ## **Diseño de la base de datos:**
  • EntidadBase:
-  - Id (PK)
-  - UsuarioID (FK -> Usuario)
+  - Id (int, PK)
+  - UsuarioID (int, FK -> Usuario.Id)
 
  • Usuario:
-  - Id (PK)
-  - Correo
-  - Password
+  - Id (int, PK)
+  - Correo (string)
+  - Password (string)
 
  • Perfil: EntidadBase
-  - Nombre
-  - Descripcion
+  - Nombre (string)
+  - Descripcion (string)
 
  • ExperienciaLaboral: EntidadBase
-  - FechaInicio
-  - FechaTermino?
-  - Vigente
-  - Empresa
-  - Descripcion
+  - FechaInicio (DateOnly)
+  - FechaTermino? (DateOnly)
+  - Vigente (string)
+  - Empresa (string)
+  - Descripcion (string)
+
+• TipoInstitucion
+  - Id (int, PK)
+  - Tipo (string)
 
  • FormacionAcademica: EntidadBase
-  - TipoInstitucion
-  - Carrera?
-  - AñoInicio
-  - AñoTermino?
-  - Vigente?
+  - TipoInstitucion (int, FK -> TipoInstitucion.Id)
+  - Carrera (string)
+  - AnhoInicio (int)
+  - AnhoTermino? (int)
+  - Vigente (string)
 
  • Hbilidad: EntidadBase
-  - Descripcion
+  - Descripcion (string)
