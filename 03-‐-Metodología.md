@@ -9,4 +9,5 @@ Se adoptará la Metodología de Desarrollo Incremental Clásica para la ejecuci�
 • **Adaptabilidad a un Entorno de Aprendizaje:** Es común que durante el desarrollo de un proyecto personal surjan nuevas ideas o se identifiquen mejoras. El modelo incremental ofrece la flexibilidad para planificar los siguientes incrementos incorporando estos hallazgos, sin comprometer la estabilidad del núcleo ya construido.
 
 • **Mitigación de Riesgos:** Al tener un producto parcialmente funcional desde las primeras etapas, se minimiza el riesgo de que el proyecto fracase por completo. Si el desarrollo se detiene en cualquier punto, siempre se tendrá una versión útil, aunque no con todas las características planeadas.
+
 En esencia, esta metodología se alinea perfectamente con la naturaleza práctica del proyecto y con las restricciones de ser un desarrollador individual, priorizando el progreso constante y la entrega de valor de forma iterativa.
