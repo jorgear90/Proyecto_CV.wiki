@@ -8,20 +8,21 @@
  - REQ - 1.5: El usuario debe poder crear y editar su Perfil principal (Nombre, correo, teléfono, etc.), el cual se guarda en SQL Server.
 
 ## **Diseño de la base de datos:**
- • EntidadBase:
-  - Id (int, PK)
-  - UsuarioID (int, FK -> Usuario.Id)
 
  • Usuario:
   - Id (int, PK)
   - Correo (string)
   - Password (string)
 
- • Perfil: EntidadBase
+ • Perfil:
+  - Id (int, PK)
+  - UsuarioID (int, FK -> Usuario.Id)
   - Nombre (string)
   - Descripcion (string)
 
- • ExperienciaLaboral: EntidadBase
+ • ExperienciaLaboral
+  - Id (int, PK)
+  - UsuarioID (int, FK -> Usuario.Id)
   - FechaInicio (DateOnly)
   - FechaTermino? (DateOnly)
   - Vigente (string)
@@ -32,12 +33,16 @@
   - Id (int, PK)
   - Tipo (string)
 
- • FormacionAcademica: EntidadBase
+ • FormacionAcademica
+  - Id (int, PK)
+  - UsuarioID (int, FK -> Usuario.Id)
   - TipoInstitucion (int, FK -> TipoInstitucion.Id)
   - Carrera (string)
   - AnhoInicio (int)
   - AnhoTermino? (int)
   - Vigente (string)
 
- • Hbilidad: EntidadBase
+ • Hbilidad
+  - Id (int, PK)
+  - UsuarioID (int, FK -> Usuario.Id)
   - Descripcion (string)
