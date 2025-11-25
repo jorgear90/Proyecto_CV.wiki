@@ -14,18 +14,18 @@
   - Correo (string)
   - Password (string)
 
- • Perfil:
+ • DatosBasicos:
   - Id (int, PK)
   - UsuarioID (int, FK -> Usuario.Id)
   - Nombre (string)
-  - Descripcion (string)
+  - Valor (string)
 
  • ExperienciaLaboral
   - Id (int, PK)
   - UsuarioID (int, FK -> Usuario.Id)
   - FechaInicio (DateOnly)
   - FechaTermino? (DateOnly)
-  - Vigente (string)
+  - Vigente (bool)
   - Empresa (string)
   - Descripcion (string)
 
@@ -37,10 +37,12 @@
   - Id (int, PK)
   - UsuarioID (int, FK -> Usuario.Id)
   - TipoInstitucion (int, FK -> TipoInstitucion.Id)
+  - NombreInstitucion (string)
   - Carrera (string)
   - AnhoInicio (int)
   - AnhoTermino? (int)
-  - Vigente (string)
+  - Vigente (bool)
+  - Descripcion
 
  • Hbilidad
   - Id (int, PK)
