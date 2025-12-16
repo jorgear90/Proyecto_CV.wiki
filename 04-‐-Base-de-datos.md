@@ -86,6 +86,7 @@
   • EncabezadoCurriculum (La implementación de este modelo es momentánea. En el cuarto incremento se precisará su utilidad)
 
     Esta tabla representa al encabezado que debe tener el curriculum del usuario.
+
     - Id (int, PK)
     - UsuarioID (int, FK -> Usuario.Id)
     - ValorEncabezado (string)
