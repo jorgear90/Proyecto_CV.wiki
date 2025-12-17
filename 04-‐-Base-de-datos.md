@@ -78,7 +78,7 @@
     Esta tabla representa los ítems que el usuario incluye en su curriculum. Para el cuarto incremento su utilidad será mas necesaria ya que el usuario podrá tener mas de un curriculum, o podrá editar uno ya echo. 
 
     - Id (int, PK)
-    - TipoDato (string – este atributo indica a que tabla pertenece el dato seleccionado)
+    - TipoDatoCurriculumID (int, FK -> TipoDatoCurriculum.Id – este atributo indica a que tabla pertenece el dato seleccionado)
     - TipoDatoID (int – este atributo indica el id del dato seleccionado)
     - CurriculumID (int, FK -> Curriculum.Id)
 
@@ -90,5 +90,13 @@
     - Id (int, PK)
     - UsuarioID (int, FK -> Usuario.Id)
     - ValorEncabezado (string)
+
+  • TipoDatoCurriculum
+
+    Esta tabla define los tipos de datos existentes utilizados en la tabla CurriculumSeleccion. Se implemento esta tabla para facilitar la automatización del registro de los ítems seleccionados al crear un curriculum.
+     - Id (int, PK)
+     - NombreTipoDato (string – hace referencia a la tabla a la que pertenecerá el dato)
+
+
 
 
